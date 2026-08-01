@@ -1,0 +1,38 @@
+{
+  "name": "cravio",
+  "version": "1.0.0",
+  "description": "A modern food delivery platform built with React, focused on performance, scalability, and an exceptional user experience.",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest",
+    "watch-test": "jest --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/msaitejasvi319/cravio.git"
+  },
+  "keywords": [
+    "react",
+    "javascript",
+    "parcel",
+    "frontend",
+    "food-delivery"
+  ],
+  "author": "Sai Tejasvi M",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/msaitejasvi319/cravio/issues"
+  },
+  "homepage": "https://github.com/msaitejasvi319/cravio#readme",
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
